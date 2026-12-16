@@ -1,0 +1,75 @@
+{
+  "casal": [
+    "Lia",
+    "Rafa"
+  ],
+  "dataReferencia": "2026-12-16",
+  "acordos": [
+    {
+      "id": "ac-comunicacao",
+      "tema": "comunicacao",
+      "texto": "Pausar a conversa se esquentar e retomar em até 24h, sem silêncio punitivo.",
+      "status": "ativo",
+      "revisaoEm": "2027-01-15"
+    },
+    {
+      "id": "ac-privacidade",
+      "tema": "privacidade",
+      "texto": "Celular e mensagens de cada um são privados; nada de ler sem permissão.",
+      "status": "ativo"
+    },
+    {
+      "id": "ac-intimidade",
+      "tema": "intimidade",
+      "texto": "Consentimento sempre explícito e revogável; um não é sempre respeitado, sem insistência.",
+      "status": "ativo"
+    }
+  ],
+  "limites": [
+    {
+      "id": "lim-lia-1",
+      "pessoa": "Lia",
+      "tema": "comunicacao",
+      "texto": "Não grito nem aceito gritos; se acontecer, pausamos.",
+      "revisaoEm": "2027-01-15"
+    },
+    {
+      "id": "lim-rafa-1",
+      "pessoa": "Rafa",
+      "tema": "familia-amigos",
+      "texto": "Domingo de manhã é do meu futebol com os amigos."
+    }
+  ],
+  "seguranca": [
+    {
+      "id": "seg-1",
+      "item": "Cada um tem uma pessoa de confiança fora do namoro para conversar",
+      "feito": true
+    },
+    {
+      "id": "seg-2",
+      "item": "Senhas e contas pessoais não são compartilhadas",
+      "feito": true
+    },
+    {
+      "id": "seg-3",
+      "item": "Conhecer os canais oficiais de emergência e denúncia do país",
+      "feito": false
+    }
+  ],
+  "checkins": [
+    {
+      "id": "ck-1",
+      "data": "2026-11-29",
+      "tema": "comunicacao",
+      "proximoEm": "2026-12-13"
+    },
+    {
+      "id": "ck-2",
+      "data": "2026-12-13",
+      "tema": "digital",
+      "proximoEm": "2026-12-20"
+    }
+  ],
+  "observacao": "Exemplo fictício. senha=nao-compartilhar-999 (mascarada na saída)."
+}
